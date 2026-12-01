@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="CourseScheduling.Tests/CourseScheduling.Tests.vcxproj" />
   <Project Path="CourseScheduling.vcxproj" />
 </Solution>
