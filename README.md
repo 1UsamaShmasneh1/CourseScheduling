@@ -1,8 +1,9 @@
 # Course Scheduling
 
-## Student
+## Team Members
 
-- Full name: Usama Shmasneh
+- Usama Shmasneh
+- Rawaa Hagrs
 
 ## Project Overview
 
